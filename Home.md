@@ -180,36 +180,6 @@ Watch the application in action on YouTube:
 
 Or view the [local demo video](videos/ApplicationTest.mp4)
 
-## 🖼️ Preview
-
-### Main Menu
-
-[<img src="img/img1.png" width="30%" alt="Main Menu"/>](img/img1.png)
-
-### Wi-Fi Direct Connection
-
-[<img src="img/img2.png" width="30%" alt="Wi-Fi Direct Menu"/>](img/img2.png)
-
-### Transfer History
-
-[<img src="img/img3.png" width="30%" alt="Transfer History"/>](img/img3.png)
-
-### Trusted Devices
-
-[<img src="img/img4.png" width="30%" alt="Trusted Devices Management"/>](img/img4.png)
-
-### File Receiver Interface
-
-[<img src="img/img5.png" width="30%" alt="File Receiver"/>](img/img5.png)
-
-### Location Permissions
-
-[<img src="img/img7.png" width="30%" alt="Location Check"/>](img/img7.png)
-
-### Wi-Fi Direct Settings
-
-[<img src="img/img8.png" width="30%" alt="Wi-Fi Direct Settings"/>](img/img8.png)
-
 ## 🤝 Contributing
 
 Contributions are highly welcomed! Here's how you can help:
