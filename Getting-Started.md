@@ -58,3 +58,7 @@ Only the Android Studio template tests exist (`ExampleUnitTest`, `ExampleInstrum
 4. The file lands in the receiver's Downloads folder and both phones add an entry to the history.
 
 There is no hosted deployment; the app is distributed only as the APKs in the repository.
+
+<img src="https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/img/img1.png" alt="The main menu" width="260">
+<img src="https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/img/img2.png" alt="The Wi-Fi Direct connection screen" width="260">
+<img src="https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/img/img5.png" alt="The file receiver screen" width="260">

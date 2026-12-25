@@ -1,5 +1,7 @@
 # WiFiDirect-FileTransfer 
 
+![WiFiDirect-FileTransfer: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/WiFiDirectFileTransfer-Kotlin/images/banner.jpg)
+
 > 🚀 **Seamless Android File Sharing via Wi-Fi Direct** - Build lightweight file transfer applications with real-time progress tracking and device management
 
 ## 📋 Description
@@ -176,9 +178,9 @@ cd WiFiDirect-FileTransfer
 
 Watch the application in action on YouTube:
 
-[![Watch Demo](videos/videoPhoto.png)](https://youtube.com/shorts/CwdRK33g_8U?feature=share)
+[![Watch Demo](https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/videos/videoPhoto.png)](https://youtube.com/shorts/CwdRK33g_8U?feature=share)
 
-Or view the [local demo video](videos/ApplicationTest.mp4)
+Or view the [local demo video](https://github.com/dawidolko/WiFiDirectFileTransfer-Kotlin/blob/main/videos/ApplicationTest.mp4)
 
 ## 🤝 Contributing
 
@@ -197,6 +199,6 @@ Created by **Dawid Olko** - Part of the Android mobile development series.
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the [MIT License](https://github.com/dawidolko/WiFiDirectFileTransfer-Kotlin/blob/main/LICENSE).
 
 ---

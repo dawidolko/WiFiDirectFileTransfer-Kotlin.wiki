@@ -58,6 +58,9 @@ sequenceDiagram
 | `trusted_devices` | List of `TrustedDevice` as Gson JSON |
 | `client_info` | Last client IP received on the control port |
 
+<img src="https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/img/img3.png" alt="The transfer history list" width="260">
+<img src="https://raw.githubusercontent.com/dawidolko/WiFiDirectFileTransfer-Kotlin/main/img/img4.png" alt="Trusted device management" width="260">
+
 ## Battery receiver
 
 `BatteryBroadcastReceiver` is registered in `MainActivity` for `ACTION_BATTERY_CHANGED`. At 20% or below it calls `removeGroup` on the Wi-Fi Direct channel and shows a toast asking the user to turn GPS off manually; apps cannot switch GPS off themselves.
